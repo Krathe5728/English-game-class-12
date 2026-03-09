@@ -1,0 +1,143 @@
+:root {
+    --primary: #6c5ce7;
+    --success: #00b894;
+    --error: #d63031;
+    --bg: #f8f9fa;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Watermark */
+.watermark {
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    font-size: 0.85rem;
+    color: #b2bec3;
+    font-style: italic;
+}
+
+.game-container {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.screen.hide { display: none; }
+
+h1 { color: var(--primary); margin-bottom: 20px; font-size: 1.8rem; }
+
+.instructions {
+    background: #f0edff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    text-align: left;
+    border-left: 5px solid var(--primary);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #636e72;
+}
+
+.question {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    color: #2d3436;
+}
+
+.btn-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 500px) {
+    .btn-grid { grid-template-columns: 1fr; }
+    .game-container { padding: 20px; }
+}
+
+.ans-btn {
+    padding: 15px;
+    border: 2px solid #dfe6e9;
+    background: var(--white);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-size: 1rem;
+    text-align: left;
+}
+
+.ans-btn:hover {
+    border-color: var(--primary);
+    background-color: #f0edff;
+    transform: translateY(-2px);
+}
+
+.ans-btn.correct {
+    background-color: var(--success) !important;
+    color: white;
+    border-color: var(--success);
+}
+
+.ans-btn.wrong {
+    background-color: var(--error) !important;
+    color: white;
+    border-color: var(--error);
+}
+
+.main-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-btn:hover { filter: brightness(1.2); }
+
+.feedback {
+    margin: 20px 0;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.feedback.correct { color: var(--success); }
+.feedback.wrong { color: var(--error); }
+
+.final-score {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 20px 0;
+    color: var(--primary);
+}

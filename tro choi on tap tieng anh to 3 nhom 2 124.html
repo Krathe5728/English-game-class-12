@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Grade 12 Review Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="watermark">Made by Group 3 - Class 12/4</div>
+
+    <div class="game-container">
+        <div id="start-screen" class="screen">
+            <h1>English Grade 12 Review Game</h1>
+            <div class="instructions">
+                <h3>Instructions:</h3>
+                <p>Choose the correct answer for each question.</p>
+                <p>Each correct answer gives you 1 point.</p>
+            </div>
+            <button id="start-btn" class="main-btn">Start Game</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class="header">
+                <span id="question-number">Question 1/50</span>
+                <span id="score">Score: 0</span>
+            </div>
+            
+            <div id="question-text" class="question"></div>
+            
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+
+            <div id="feedback" class="feedback hide"></div>
+            <button id="next-btn" class="main-btn hide">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>Game Over</h2>
+            <p id="final-score" class="final-score">Your Score: 0</p>
+            <button id="restart-btn" class="main-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
